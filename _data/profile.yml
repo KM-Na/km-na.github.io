@@ -14,8 +14,10 @@ links:
     url: "https://www.linkedin.com/in/kyungmi-na-b2ab34165/"
 
 bio:
-  - "Write 2–4 crisp sentences describing your research. Keep it specific and concrete."
-  - "Add another paragraph for interests, methods, or your broader mission."
+  - BS, Mechanical engineering, POSTECH
+  - MS, Aerospace engineering, KAIST
+  - My work is related to the intersection of artificial intelligence and physical intelligence. Currently, I'm focused on bringing physical intelligence to life through metamaterials, specifically by developing new design methodologies that leverage differentiable simulation. I am trying to find ways to make materials “smarter” through computational design.
+  - Beyond research, I like to run, read books, write blogs, and enjoy taste of coffee.  
 
 snapshots:
   - title: "Project / Topic A"
