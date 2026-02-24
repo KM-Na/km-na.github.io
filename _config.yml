@@ -1,0 +1,12 @@
+title: "Your Name"
+description: "Short tagline about your research."
+url: "https://USERNAME.github.io"   # <-- change USERNAME
+baseurl: ""                         # keep empty for USERNAME.github.io
+permalink: /:categories/:year/:month/:day/:title/
+markdown: kramdown
+
+kramdown:
+  input: GFM
+
+# Optional: show future posts = false by default
+future: false

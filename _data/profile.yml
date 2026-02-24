@@ -1,0 +1,45 @@
+name: "Kyungmi Na"
+subtitle: "PhD Student • Machine Learning (Aerospace Engineering) • Georgia Tech"
+office: "Office: Building-Room (optional)"
+email: "yourname [at] university [dot] edu"
+
+links:
+  - label: "GitHub"
+    url: "https://github.com/USERNAME"
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/"
+  - label: "CV"
+    url: "/assets/cv.pdf"
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/"
+
+bio:
+  - "Write 2–4 crisp sentences describing your research. Keep it specific and concrete."
+  - "Add another paragraph for interests, methods, or your broader mission."
+
+snapshots:
+  - title: "Project / Topic A"
+    detail: "1-line description of what you did / are doing."
+    url: "/research/"
+  - title: "Talk / Demo / Paper highlight"
+    detail: "Short context, what was the contribution?"
+    url: "/news/"
+
+news:
+  - date: "Feb 23, 2026"
+    text: "Launched this website."
+    url: "/blog/welcome/"
+  - date: "Jan 10, 2026"
+    text: "Submitted Paper X to Conference Y."
+    url: ""
+
+publications:
+  - cite: "Author, A.; Author, B. Title. *Venue*, Year."
+    url: ""
+  - cite: "Author, A. Another Title. *arXiv*, Year."
+    url: ""
+
+external_writing:
+  - date: "Jul 24, 2025"
+    title: "A blog post elsewhere"
+    url: "https://example.com"

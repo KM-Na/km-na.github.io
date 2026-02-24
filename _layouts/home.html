@@ -1,0 +1,99 @@
+---
+layout: default
+---
+
+{% assign p = site.data.profile %}
+
+<section class="hero">
+  <img class="avatar" src="{{ '/assets/img/profile.png' | relative_url }}" alt="Profile photo" />
+  <div>
+    <h1 class="h1">{{ p.name }}</h1>
+    <div class="sub">{{ p.subtitle }}</div>
+    {% if p.office %}<div class="meta">{{ p.office }}</div>{% endif %}
+    {% if p.email %}<div class="meta">{{ p.email }}</div>{% endif %}
+
+    <div class="links">
+      {% for l in p.links %}
+        <a class="pill" href="{{ l.url | relative_url }}">{{ l.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+{% for para in p.bio %}
+  <p>{{ para }}</p>
+{% endfor %}
+
+<div class="rule"></div>
+
+<section class="section">
+  <h2>Working snapshots</h2>
+  {% for s in p.snapshots %}
+    <div class="item">
+      <div class="title">
+        {% if s.url and s.url != "" %}
+          <a href="{{ s.url | relative_url }}">{{ s.title }}</a>
+        {% else %}
+          {{ s.title }}
+        {% endif %}
+      </div>
+      <div class="detail">{{ s.detail }}</div>
+    </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>News</h2>
+  {% for n in p.news %}
+    <div class="item">
+      <div class="title">
+        {{ n.date }}:
+        {% if n.url and n.url != "" %}
+          <a href="{{ n.url | relative_url }}">{{ n.text }}</a>
+        {% else %}
+          {{ n.text }}
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Publications</h2>
+  {% for pub in p.publications %}
+    <div class="item">
+      <div class="detail">
+        {% if pub.url and pub.url != "" %}
+          <a href="{{ pub.url }}">{{ pub.cite }}</a>
+        {% else %}
+          {{ pub.cite }}
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2>Latest blog posts</h2>
+  <ul class="post-list">
+    {% for post in site.posts limit:5 %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <span class="small"> — {{ post.date | date: "%b %d, %Y" }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+
+  {% if p.external_writing %}
+    <h2 style="margin-top:18px;">External writing</h2>
+    {% for w in p.external_writing %}
+      <div class="item">
+        <div class="title">{{ w.date }}: <a href="{{ w.url }}">{{ w.title }}</a></div>
+      </div>
+    {% endfor %}
+  {% endif %}
+</section>
+
+<p class="small" style="margin-top:22px;"><a href="#top">Back to top</a></p>
