@@ -1,17 +1,17 @@
 name: "Kyungmi Na"
 subtitle: "PhD Student • Machine Learning (Aerospace Engineering) • Georgia Tech"
-office: "Office: Building-Room (optional)"
-email: "yourname [at] university [dot] edu"
+office: "Office: Weber 201, Atlanta, GA"
+email: "kna35 [at] gatech [dot] edu"
 
 links:
   - label: "GitHub"
-    url: "https://github.com/USERNAME"
+    url: "https://github.com/KM-Na"
   - label: "Google Scholar"
-    url: "https://scholar.google.com/"
+    url: "https://scholar.google.com/citations?user=l0ckL3MAAAAJ&hl=ko/"
   - label: "CV"
-    url: "/assets/cv.pdf"
+    url: "/assets/Kyungmi_Na_CV_11_2025.pdf"
   - label: "LinkedIn"
-    url: "https://www.linkedin.com/"
+    url: "https://www.linkedin.com/in/kyungmi-na-b2ab34165/"
 
 bio:
   - "Write 2–4 crisp sentences describing your research. Keep it specific and concrete."
