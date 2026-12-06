@@ -1,12 +1,16 @@
-<nav class="nav">
+<nav class="nav" aria-label="Main navigation">
   <div class="nav-left">
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <a href="{{ '/research/' | relative_url }}">Research</a>
-    <a href="{{ '/news/' | relative_url }}">News</a>
-    <a href="{{ '/about/' | relative_url }}">About</a>
-    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+    {% assign labels = "Home,Research,Projects,Publications,News,About,Blog" | split: "," %}
+    {% for label in labels %}
+      {% if label == "Home" %}
+        {% assign path = "/" %}
+      {% else %}
+        {% assign path = label | downcase | prepend: "/" | append: "/" %}
+      {% endif %}
+      <a href="{{ path | relative_url }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ label }}</a>
+    {% endfor %}
   </div>
   <div class="nav-right">
-    <button class="btn" onclick="toggleTheme()">Toggle theme</button>
+    <button class="btn" type="button" id="theme-toggle" aria-pressed="false">Dark theme</button>
   </div>
 </nav>

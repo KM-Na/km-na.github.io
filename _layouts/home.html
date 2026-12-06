@@ -28,20 +28,16 @@ layout: default
 
 <div class="rule"></div>
 
-<section class="section">
-  <h2>Working snapshots</h2>
-  {% for s in p.snapshots %}
-    <div class="item">
-      <div class="title">
-        {% if s.url and s.url != "" %}
-          <a href="{{ s.url | relative_url }}">{{ s.title }}</a>
-        {% else %}
-          {{ s.title }}
-        {% endif %}
-      </div>
-      <div class="detail">{{ s.detail }}</div>
-    </div>
-  {% endfor %}
+<section class="section home-projects">
+  <div class="section-heading">
+    <h2>Projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  <ul class="home-project-list">
+    {% for project in site.data.projects %}
+      <li><a href="{{ '/projects/' | relative_url }}#{{ project.id }}">{{ project.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
 </section>
 
 <section class="section">
@@ -61,18 +57,18 @@ layout: default
 </section>
 
 <section class="section">
-  <h2>Publications</h2>
-  {% for pub in p.publications %}
-    <div class="item">
-      <div class="detail">
-        {% if pub.url and pub.url != "" %}
-          <a href="{{ pub.url }}">{{ pub.cite }}</a>
-        {% else %}
-          {{ pub.cite }}
-        {% endif %}
-      </div>
+  <div class="section-heading">
+    <h2>Selected publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  </div>
+  {% assign featured = site.data.publications | where: "featured", true %}
+  {% for work in featured %}
+    <div class="home-publication">
+      <a href="{{ work.url }}">{{ work.title | escape }}</a>
+      <div class="small">{{ work.venue | escape }}{% if work.type == "Preprint" %} preprint{% endif %} · {{ work.year }}</div>
     </div>
   {% endfor %}
+  <p><a href="{{ '/publications/' | relative_url }}#presentations">Conference presentations</a></p>
 </section>
 
 <section class="section">

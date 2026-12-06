@@ -1,7 +1,7 @@
-title: "Your Name"
-description: "Short tagline about your research."
-url: "https://USERNAME.github.io"   # <-- change USERNAME
-baseurl: ""                         # keep empty for USERNAME.github.io
+title: "Kyungmi Na"
+description: "Research by Kyungmi Na on machine learning, mechanical metamaterials, and aerospace engineering."
+url: "https://km-na.github.io"
+baseurl: ""
 permalink: /:categories/:year/:month/:day/:title/
 markdown: kramdown
 
@@ -10,3 +10,6 @@ kramdown:
 
 # Optional: show future posts = false by default
 future: false
+
+exclude:
+  - "assets/*:Zone.Identifier"

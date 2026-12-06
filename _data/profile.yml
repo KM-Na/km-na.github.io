@@ -19,26 +19,12 @@ bio:
   - My work is related to the intersection of artificial intelligence and physical intelligence. Currently, I'm focused on bringing physical intelligence to life through metamaterials, specifically by developing new design methodologies that leverage differentiable simulation. I am trying to find ways to make materials “smarter” through computational design.
   - Beyond research, I like to run, read books, write blogs, and enjoy taste of coffee.  
 
-snapshots:
-  - title: "Project / Topic A"
-    detail: "1-line description of what you did / are doing."
-    url: "/research/"
-  - title: "Talk / Demo / Paper highlight"
-    detail: "Short context, what was the contribution?"
-    url: "/news/"
-
 news:
   - date: "Feb 23, 2026"
     text: "Launched this website."
     url: "/blog/welcome/"
   - date: "Jan 10, 2026"
     text: "Submitted Paper X to Conference Y."
-    url: ""
-
-publications:
-  - cite: "Author, A.; Author, B. Title. *Venue*, Year."
-    url: ""
-  - cite: "Author, A. Another Title. *arXiv*, Year."
     url: ""
 
 external_writing:

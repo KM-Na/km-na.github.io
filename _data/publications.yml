@@ -1,0 +1,65 @@
+- type: Journal articles
+  featured: true
+  title: Nonlinear optimal control for flight vehicles using neural operators and physics-informed neural networks
+  authors: [Kyung-Mi Na, Chang-Hun Lee]
+  venue: "Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering"
+  details: "240(16), 2259–2279"
+  year: 2026
+  url: https://doi.org/10.1177/09544100261451532
+
+- type: Journal articles
+  title: Missile Aerodynamics Model Learning through Center-of-Pressure Estimation based on a Dynamics-embedded Neural-ODE
+  authors: [Taehee Han, Ki-wook Jung, Saehawn Ahn, Kyung-Mi Na, Chang-Hun Lee]
+  venue: Journal of Institute of Control, Robotics and Systems
+  details: "32(2), 278–289"
+  year: 2026
+  url: https://doi.org/10.5302/J.ICROS.2026.25.0266
+
+- type: Journal articles
+  title: Practical fault-tolerant control allocation based on attainable control set analysis for a coaxial dodecacopter
+  authors: [Dain Yoon, Kyung-Mi Na, Jayden Dongwoo Lee, Chang-Hun Lee, Hyochoong Bang]
+  venue: Control Engineering Practice
+  details: "156, article 106235"
+  year: 2025
+  url: https://doi.org/10.1016/j.conengprac.2024.106235
+
+- type: Journal articles
+  title: Identification of Uncertain Parameter in Flight Vehicle Using Physics-Informed Deep Learning
+  authors: [Kyung-Mi Na, Chang-Hun Lee]
+  venue: Journal of Aerospace Information Systems
+  details: "21(2), 152–167"
+  year: 2024
+  url: https://doi.org/10.2514/1.I011269
+
+- type: Conference papers
+  title: Physics-Informed Deep Learning Approach to Solve Optimal Control Problem
+  authors: [Kyung-Mi Na, Chang-Hun Lee]
+  venue: AIAA SCITECH 2024 Forum
+  details: Paper 2024-0945
+  year: 2024
+  url: https://doi.org/10.2514/6.2024-0945
+
+- type: Conference papers
+  title: Estimation of Aerodynamic Uncertainty in Missile System Using Physics-Informed Neural Network Framework
+  authors: [Kyung-Mi Na, Jongchan Park, Ki-Wook Jung, Chang-Hun Lee]
+  venue: Robot Intelligence Technology and Applications 7
+  details: "RiTA 2022 proceedings, pp. 3–14"
+  year: 2023
+  url: https://doi.org/10.1007/978-3-031-26889-2_1
+
+- type: Conference papers
+  title: MPPI Control-Based Adaptive Pursuit Guidance for Path-Following Control of Quadrotors in the Presence of Wind Disturbances
+  authors: [Eui-Taek Jeong, Sang-Don Lee, Kyung-Mi Na, Chang-Hun Lee]
+  venue: Robot Intelligence Technology and Applications 7
+  details: "RiTA 2022 proceedings, pp. 37–48"
+  year: 2023
+  url: https://doi.org/10.1007/978-3-031-26889-2_4
+
+- type: Preprint
+  featured: true
+  title: Sensing Intelligence as a Trainable Metamaterial Property
+  authors: [Kyungmi Na, Yifei Li, Xinyi Yang, Bolei Deng]
+  venue: arXiv
+  details: "2605.23967"
+  year: 2026
+  url: https://arxiv.org/abs/2605.23967

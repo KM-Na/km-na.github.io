@@ -1,0 +1,40 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<main class="catalogue">
+  <header class="catalogue-header">
+    <h1>Publications</h1>
+    <p><a href="#presentations">Conference presentations</a> · <a href="https://orcid.org/0000-0001-7699-0096">ORCID profile</a></p>
+  </header>
+  {% assign groups = site.data.publications | group_by: 'type' %}
+  {% for group in groups %}
+    <section class="publication-group" aria-labelledby="{{ group.name | slugify }}">
+      <h2 id="{{ group.name | slugify }}">{{ group.name | escape }}</h2>
+      {% for paper in group.items %}
+        <article class="publication-row">
+          <span class="publication-year">{{ paper.year }}</span>
+          <div>
+            <h3 class="publication-title"><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+            <p class="publication-authors">{% for author in paper.authors %}{% if author == 'Kyung-Mi Na' or author == 'Kyungmi Na' %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+            <p class="publication-venue"><cite>{{ paper.venue | escape }}</cite>, {{ paper.details | escape }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+  {% endfor %}
+  <section class="publication-group" id="presentations" aria-labelledby="presentations-heading">
+    <h2 id="presentations-heading">Conference presentations</h2>
+    {% for talk in site.data.presentations %}
+      <article class="publication-row">
+        <time class="publication-year" datetime="{{ talk.date }}">{{ talk.date | date: "%b %d" }}<br>{{ talk.date | date: "%Y" }}</time>
+        <div>
+          <h3 class="publication-title"><a href="{{ talk.url | escape }}">{{ talk.title | escape }}</a></h3>
+          <p class="publication-authors">Presented by <strong>{{ talk.presenter | escape }}</strong>{% if talk.coauthors %}, with {{ talk.coauthors | array_to_sentence_string: "and" | escape }}{% endif %}</p>
+          <p class="publication-venue">{{ talk.conference | escape }} · {{ talk.place | escape }}</p>
+        </div>
+      </article>
+    {% endfor %}
+  </section>
+</main>

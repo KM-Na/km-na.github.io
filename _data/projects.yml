@@ -1,0 +1,57 @@
+- id: sensing-intelligence
+  title: Sensing Intelligence
+  steps:
+    - Apply forces
+    - Track lattice motion
+    - Infer force histories
+  figure_alt: A blue lattice of connected blocks with four separate loading pads along the top edge.
+  figure_caption: Four pads along the top edge provide distinct places to load the sensing lattice.
+  motion_caption: A simulated load at the upper left sets the blocks in motion. Brighter colors show where the blocks are moving faster.
+  overview: >-
+    Can the motion of a material reveal the forces acting on it? I design a
+    mechanical metamaterial and a neural network together. The material’s geometry
+    shapes how it moves under load, and the network learns to estimate the applied
+    forces from that motion.
+
+- id: diffsound
+  title: DiffSound
+  steps:
+    - Shape the metal tag
+    - Strike and record
+    - Identify the tag
+  figure_alt: A rendering of a circular metal tag with a central hole and four curved slots near the rim.
+  figure_caption: In this tag design, the curved slots shape the frequencies that ring after a strike.
+  motion_caption: The cursor follows a microphone recording of this tag after a tap. Bright bands mark strong frequencies. The sound plays 24 times slower so its high frequencies are audible.
+  overview: >-
+    I study how to shape metal tags so that each produces a distinctive ring when
+    tapped. I compare simulated sounds with recordings to understand how reliably
+    the tags can be identified at different distances and in background noise.
+
+- id: inverse-design
+  title: Inverse Design
+  steps:
+    - Set a target stress–strain curve
+    - Design the lattice
+    - Test it in compression
+  figure_alt: A cream-colored lattice of hinged cells held between blue and red compression fixtures.
+  figure_caption: A fabricated lattice mounted for a compression test.
+  motion_caption: Simulation of the lattice under compression. Color indicates the direction and magnitude of each cell’s rotation.
+  overview: >-
+    I start with a desired stress–strain curve and work backward to design a
+    lattice of hinged cells. This lets me explore how the size of the lattice and
+    small variations in fabrication affect the way it resists compression.
+
+- id: metamaterial-robot-gripper
+  title: Metamaterial Robot Gripper
+  steps:
+    - Contact the object
+    - Measure the force
+    - Estimate the object’s shape
+  figure_alt: Two blue lattice jaws flank a gold ball. An enlarged view shows the cells of one jaw contacting the ball.
+  figure_caption: Simulated jaws before contact (left) and a close-up of one jaw under compression (right).
+  motion_caption: Two matching lattice jaws close around a rigid ball in simulation. The cells rotate as the jaws press against the ball.
+  overview: >-
+    Can a gripper sense an object’s shape through the forces it feels? I use
+    simulations and compression tests with physical prototypes to study how a
+    flexible lattice deforms against curved surfaces and what the force signal
+    reveals about the object’s profile.

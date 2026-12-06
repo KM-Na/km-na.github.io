@@ -61,3 +61,154 @@ a:hover{text-decoration:underline}
 .small{font-size:14px; color:var(--muted)}
 .post-list{margin:0; padding-left:18px}
 .footer{margin-top:26px; color:var(--muted); font-size:13px}
+.nav a[aria-current="page"]{
+  color:var(--link);
+  text-decoration:underline;
+  text-decoration-thickness:2px;
+  text-underline-offset:0.4em;
+}
+.nav .btn{white-space:nowrap}
+:focus-visible{outline:2px solid var(--link); outline-offset:4px}
+
+.section-heading{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:4px 14px;
+}
+.section-heading > a{font-size:0.9375rem}
+.home-project-list{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  list-style:none;
+  margin:0;
+  padding:0;
+  border-top:1px solid var(--rule);
+}
+.home-project-list li{padding:8px 0; border-bottom:1px solid var(--rule)}
+.home-publication{padding:10px 0; border-top:1px solid var(--rule)}
+.home-publication > a{font-weight:600}
+
+.catalogue{padding-top:clamp(28px,5vw,48px)}
+.catalogue-header{margin-bottom:28px}
+.catalogue-header h1{
+  margin:0;
+  font-size:clamp(2rem,4vw,2.75rem);
+  line-height:1.12;
+  letter-spacing:-0.035em;
+}
+.catalogue-header p{max-width:67ch; margin:12px 0 0; color:var(--muted)}
+.project-index{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px;
+  margin-top:18px;
+  font-size:0.9375rem;
+}
+.project-index a{text-decoration:underline; text-underline-offset:0.18em}
+.project-row{
+  padding:30px 0 36px;
+  border-top:1px solid var(--rule);
+  scroll-margin-top:16px;
+}
+.project-row h2,.publication-group h2{
+  margin:0;
+  font-size:1.25rem;
+  line-height:1.35;
+  letter-spacing:-0.015em;
+}
+.project-row h2{font-size:clamp(1.4rem,3vw,1.75rem)}
+.project-overview{max-width:78ch; margin:8px 0 18px; line-height:1.6}
+.project-scheme{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  margin:0 0 18px;
+  padding:0;
+  list-style:none;
+  background:var(--scheme-bg);
+  border:1px solid var(--scheme-line);
+  border-radius:9px;
+}
+.projects{
+  --scheme-bg:#eff5fc;
+  --scheme-line:#d2dfed;
+  --scheme-text:#21456c;
+}
+.dark .projects{
+  --scheme-bg:#152338;
+  --scheme-line:#32445e;
+  --scheme-text:#c1d8f5;
+}
+.project-scheme li{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px 16px;
+  text-align:center;
+  color:var(--scheme-text);
+  line-height:1.35;
+  font-weight:600;
+  font-size:0.9375rem;
+}
+.project-scheme li + li::before{
+  content:"";
+  position:absolute;
+  left:-6px;
+  top:50%;
+  width:9px;
+  height:9px;
+  border:solid var(--scheme-text);
+  border-width:1.5px 1.5px 0 0;
+  transform:translateY(-50%) rotate(45deg);
+}
+.project-media{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 20px;
+}
+.project-media figure{margin:0; min-width:0}
+.project-still,.project-media video{
+  display:block;
+  width:100%;
+  aspect-ratio:16/10;
+  background:#fff;
+  border:1px solid var(--rule);
+  border-radius:8px;
+  object-fit:contain;
+  overflow:hidden;
+}
+.project-still img{display:block; width:100%; height:100%; object-fit:contain}
+.project-still:focus-visible{outline-offset:2px}
+.project-media figcaption{margin-top:8px; color:var(--muted); font-size:0.9375rem; line-height:1.45}
+
+.publication-group{margin:32px 0 0}
+.publication-group h2{padding-bottom:12px; border-bottom:1px solid var(--rule)}
+.publication-group ul,.publication-group ol{list-style:none; padding:0; margin:0}
+.publication-row{
+  display:grid;
+  grid-template-columns:4.5rem minmax(0,1fr);
+  gap:16px;
+  padding:15px 0;
+  border-bottom:1px solid var(--rule);
+}
+.publication-year{margin:0; color:var(--muted); font-variant-numeric:tabular-nums}
+.publication-title{margin:0; font-size:1.0625rem; font-weight:650; line-height:1.4}
+.publication-authors,.publication-venue{margin:4px 0 0; font-size:0.9375rem; line-height:1.5}
+.publication-venue{color:var(--muted)}
+
+@media (max-width:680px){
+  .nav{flex-wrap:wrap; align-items:flex-start; gap:12px}
+  .nav-left{gap:8px 14px}
+  .project-row{padding:22px 0 26px}
+  .project-media{grid-template-columns:1fr}
+  .project-scheme li{padding:10px 8px; font-size:0.875rem}
+}
+@media (max-width:460px){
+  .home-project-list{grid-template-columns:1fr}
+  .publication-row{grid-template-columns:1fr; gap:4px}
+}
+
+#inverse-design .project-still,#inverse-design video{aspect-ratio:1}

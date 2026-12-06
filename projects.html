@@ -1,0 +1,46 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+<main class="catalogue projects">
+  <header class="catalogue-header">
+    <h1>Projects</h1>
+    <p>I study how the shape of a mechanical structure influences what it can sense, how it sounds, and how it responds to contact.</p>
+    <nav class="project-index" aria-label="Jump to a project">
+      {% for project in site.data.projects %}
+        <a href="#{{ project.id }}">{{ project.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  {% for project in site.data.projects %}
+    {% assign media_path = '/assets/projects/' | append: project.id | append: '/' %}
+    <article class="project-row" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
+      <h2 id="{{ project.id }}-title">{{ project.title | escape }}</h2>
+      <p class="project-overview">{{ project.overview | escape }}</p>
+      <ol class="project-scheme" role="list" aria-label="{{ project.title | escape }} workflow">
+        {% for step in project.steps %}
+          <li>{{ step | escape }}</li>
+        {% endfor %}
+      </ol>
+      <div class="project-media">
+        <figure>
+          <a class="project-still" href="{{ media_path | append: 'figure.webp' | relative_url }}" aria-label="Open the full-size {{ project.title | escape }} figure">
+            <img src="{{ media_path | append: 'figure.webp' | relative_url }}" alt="{{ project.figure_alt | escape }}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>{{ project.figure_caption | escape }}</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none"
+                 src="{{ media_path | append: 'motion.mp4' | relative_url }}"
+                 poster="{{ media_path | append: 'poster.webp' | relative_url }}"
+                 aria-label="{{ project.title | escape }} animation"
+                 aria-describedby="{{ project.id }}-motion">
+            <a href="{{ media_path | append: 'motion.mp4' | relative_url }}">Open the animation</a>
+          </video>
+          <figcaption id="{{ project.id }}-motion">{{ project.motion_caption | escape }}</figcaption>
+        </figure>
+      </div>
+    </article>
+  {% endfor %}
+</main>
